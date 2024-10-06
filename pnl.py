@@ -11,9 +11,9 @@ razerpay=0
 i=0
 
 wcapi = API(
-    url="https://fotovilla.in/",
-    consumer_key="REMOVED_CONSUMER_KEY",
-    consumer_secret="REMOVED_CONSUMER_SECRET",
+    url="https://yoursite.com/",
+    consumer_key="Your woocommerce api key",
+    consumer_secret="Your woocommerce api key",
     version="wc/v3"
 )
 if datetime.now().hour>10:
